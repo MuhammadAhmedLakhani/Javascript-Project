@@ -1,0 +1,57 @@
+@font-face {
+    font-family: "Flexo bold";
+    src: url(fonts/Flexo-Bold.ttf);
+}
+
+
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.main{
+    width: 100vw;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLiD_553nZYrAQj1Uj7Mw5ZH4mWTf5Rwn7Zg&s");
+    background-size: cover;
+    filter:contrast(70%);
+    background-repeat: no-repeat;   
+}
+.heading {
+    height: 400px;
+    flex-direction: column !important;
+    align-items: center;
+    justify-content: center;
+}
+.content {
+    background-color: aqua  ;
+    font-size: 70px;
+    font-family: 'Flexo bold';
+    color: black
+}
+
+.content > span {
+    margin: 0px 70px;
+}
+
+.wrapper {
+    display: flex;
+    justify-content: center;
+}
+
+.details  {
+    height: 400px;
+}
+
+.bold {
+    background-color:aqua;
+}
+
+.time-details {
+    color:black;
+    font-weight: 800;
+}
+
+.details-cont {
+    height: 200px;
+}
